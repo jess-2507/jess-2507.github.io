@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f7f3ef; /* Fondo claro que combina con verde */
+    color: #333;
+}
+
+header {
+    background-color: #556b2f; /* Verde olivo */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    display: block;
+    margin: 0 auto 10px;
+}
+
+nav {
+    background: #6b8e23; /* Verde oliva más claro para contraste */
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #f0e68c; /* Un tono dorado/amarillento para resaltar */
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px;
+    font-size: 18px;
+}
+
+img {
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px #aaa;
+}
+
+footer {
+    background: #556b2f; /* Verde olivo */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
